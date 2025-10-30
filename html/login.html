@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Whack-a-mole</title>
+  <link href="../css/style.css" rel="stylesheet">
+  <style>
+    body {
+      background-image: url("../Images/background.jpg");
+      background-size: cover;
+      background-repeat: no-repeat;
+    }
+  </style>
+  <script defer src="../Js/login.js"></script>
+</head>
+
+<body>  
+  <nav class="bottombar">
+    <a href="/html/register.html">Register</a>
+    <a href="/html/login.html">Login</a>
+    <a href="/html/ranking.html">Ranking</a>
+    <a href="/html/start.html">Start</a>
+  </nav>
+  <form id="loginForm" class="login-container">
+    <h1>Whack-a-mole</h1>
+    <h2>Login</h2>
+    <div class="form-group">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email"placeholder="Enter your email">
+      <span class="error" id="emailError"></span>
+    </div>
+
+    <div class="form-group">
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" placeholder="Enter your password">
+      <span class="error" id="passwordError"></span>
+    </div>
+
+    <div class="form-group">
+      <span id="formMessage" class="success"></span>
+    </div>
+
+    <div class="button-group">
+        <button type="submit" class="loginL">Login</button>
+       <button type="button" class="cancel" onclick="window.location.href='../Index.html'">Cancel</button>
+    </div>
+  </form>
+</body>

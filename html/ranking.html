@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whack-a-mole</title>
+    <link href="../css/style.css" rel="stylesheet">
+    <style>
+        body {
+            background-image: url("../Images/background.jpg");
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+    </style>
+    <script defer src="../Js/ranking.js"></script>
+</head>
+
+<body>
+    <nav>
+        <nav class="bottombar">
+            <a href="/Index.html">Home</a>
+            <a href="/html/ranking.html">Ranking</a>
+            <a href="/html/start.html">Start</a>
+        </nav>
+    </nav>
+    <div class="ranking-style">
+        <div id="divT">
+            <h1>Whack-a-mole</h1>
+            <h2>Top Scores</h2>
+
+            <table class="score">
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Score</th>
+                    </tr>
+                </thead>
+                <tbody id="rankingTable"></tbody>
+            </table>
+        </div>
+    </div>
+</body>
+
+</html>

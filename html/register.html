@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Whack-a-mole</title>
+  <link href="../css/style.css" rel="stylesheet">
+  <style>
+    body {
+      background-image: url("../Images/background.jpg");
+      background-size: cover;
+      background-repeat: no-repeat;
+    }
+  </style>
+  <script defer src="../Js/register.js"></script>
+</head>
+
+<body>
+  <div class="bottombar">
+    <a href="/html/register.html">Register</a>
+    <a href="/html/login.html">Login</a>
+    <a href="/html/ranking.html">Ranking</a>
+    <a href="/html/start.html">Start</a>
+  </div>
+  <form id="registerForm">
+    <div class="register-container">
+      <h1>Whack-a-mole</h1>
+      <h2>Register</h2>
+      <div class="form-group">
+        <label for="Name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Enter your name">
+        <span class="error" id="nameError"></span>
+      </div>
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Enter your email">
+        <span class="error" id="emailError"></span>
+      </div>
+      <div class="form-group">
+        <label for="DOB">DOB</label>
+        <input type="date" id="DOB" placeholder="Enter your DOB">
+        <span class="error" id="dobError"></span>
+      </div>
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter your password">
+        <span class="error" id="passwordError"></span>
+      </div>
+      <div class="form-group">
+        <span class="success" id="formMessage"></span>
+      </div>
+
+
+      <div class="button-group">
+        <button type="submit" class="register">Register</button>
+        <button type="button" class="cancel" onclick="window.location.href='../Index.html'">Cancel</button>
+      </div>
+    </div>
+  </form>
+
+</body>
+
+</html>

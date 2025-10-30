@@ -1,0 +1,218 @@
+@font-face {
+  font-family: 'Fredoka';
+  src: url('../fonts/Fredoka.ttf') format('truetype');
+}
+
+.main-container {
+  text-align: center;
+  width: 100%;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Fredoka', sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: black;
+}
+
+header {
+  color: red;
+  font-size: 99px;
+  text-shadow: 1px 2px 3px black;
+}
+
+a {
+  color: white;
+}
+
+#board {
+  width: 500px;
+  height: 450px;
+
+  display: grid;
+  grid-template-columns: repeat(3, 150px);
+  grid-template-rows: repeat(3, 150px);
+  background-color: skyblue;
+
+  background-image: url("/Images/soil.jpg");
+  background-size: cover;
+  border: 3px solid white;
+  border-radius: 25px;
+
+}
+
+#board div {
+  width: 180px;
+  height: 180px;
+  background-image: url("../Images/hole.png");
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.mole {
+
+  width: 100px;
+  height: 100px;
+
+  pointer-events: none;
+  user-select: none;
+  object-fit: contain;
+
+  transform: translate(15px, -30px); 
+  
+  -webkit-user-drag: none;
+  -webkit-user-select: none;
+}
+
+.bomb {
+  width: 100px;
+  height: 100px;
+
+  pointer-events: none;
+  user-select: none;
+  object-fit: contain;
+  transform: translate(29px, -10px);
+}
+
+#divT {
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  width: 350px;
+}
+
+input {
+  padding: 5px;
+  font-size: 16px;
+  border: 1px solid black;
+  border-radius: 10px;
+}
+
+th,
+td {
+  border: 1px solid #999;
+}
+
+.bottombar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.85);
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 10px 0;
+  z-index: 888;
+}
+
+.ranking-style {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+.score {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.score th,
+.score td {
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+  font-size: 16px;
+  color: #333;
+}
+
+.score th {
+  background-color: #f2f2f2;
+}
+
+.login-container,
+.register-container {
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  width: 300px;
+}
+
+h1 {
+  color: red;
+  text-shadow: 2px 2px #000;
+  margin-bottom: 10px;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+label {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.button-group {
+  display: flex;
+  justify-content: space-between;
+}
+
+.loginL,
+.cancel,
+.register,
+#playAgainBtn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.loginL,
+.register,
+#playAgainBtn {
+  background-color: #4CAF50;
+  color: white;
+}
+
+.cancel {
+  background-color: #f44336;
+  color: white;
+}
+.error {
+  color: red;
+  font-size: 12px;
+  margin-top: 5px;
+  display: block;
+}
+
+.success {
+  color: green;
+  font-size: 14px;
+  margin-top: 10px;
+  display: block;
+}
+.highlight { background-color: rgba(255,255,0,0.25); }
